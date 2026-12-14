@@ -1,2 +1,3 @@
+# Python bytecode from local grade runs stays out of the entry.
 __pycache__/
 *.pyc
